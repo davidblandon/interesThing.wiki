@@ -9,4 +9,5 @@ Developed by:
 * Laura Ortiz Caballero (Developer)
 
 [[Deliverable 1: MVC Architecture]]
+
 [[Programming Style Guide]]
