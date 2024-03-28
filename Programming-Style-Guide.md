@@ -1,4 +1,4 @@
-# Programming Style Guide
+# Codifyng Style Guide
 
 * Use camelCase for variable and method names in your Laravel controllers, models, and classes.
 * Name your controller, model, and resource classes using CamelCase format, and methods using camelCase.
