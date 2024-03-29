@@ -5,6 +5,5 @@
 
 
 # Class Diagram
-<a href="https://ibb.co/dGfkJKc"><img src="https://i.ibb.co/dGfkJKc/Class-diagram-final.png" alt="Class-diagram-final" border="0"></a>
-
+![](https://i.ibb.co/dGfkJKc/Class-diagram-final.png)
 # Architecture Diagram
