@@ -13,4 +13,4 @@ When the auction ends, the customer with the highest bid becomes the winner and 
 
 # Architecture Diagram
 
-![](https://ibb.co/ggpyjpm)
+![](https://i.ibb.co/6sxYnxr/Whats-App-Image-2024-04-03-at-5-24-05-AM.jpg)
