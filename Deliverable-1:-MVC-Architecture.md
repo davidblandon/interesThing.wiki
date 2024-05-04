@@ -9,7 +9,7 @@ After evaluation, we classify the products and put them up for sale on our onlin
 When the auction ends, the customer with the highest bid becomes the winner and is notified immediately. Then, we coordinate the delivery of the item to the winning customer of the auction so that they can enjoy their new acquisition.
 
 # Class Diagram
-<a href="https://ibb.co/0cGL8sr"><img src="https://i.ibb.co/yXQCG4q/Class-diagram-final.png" alt="Class-diagram-final" border="0"></a>
+![Class Diagram](https://i.postimg.cc/g0DtYbv8/Final-Class-Diagram-Interesthing.png)
 
 # Architecture Diagram
 
