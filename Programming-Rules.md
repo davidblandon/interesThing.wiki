@@ -7,6 +7,7 @@
 * Clear Naming Conventions: Ensure method names clearly indicate their purpose, and keep route names consistent with these method names.
 * Error Handling: Gracefully manage errors within the application and return appropriate HTTP status codes along with informative error messages.
 * Use Translations: Employ translation files (lang) for any text output, which will make localization efforts easier in the future.
+* Never echo directly in a controller.
 
 ## Example: UserController
 Here’s how a UserController might look following the rules:
@@ -245,6 +246,7 @@ class Product extends Model
 * Organize Views by Feature: Place each view within a folder named after its corresponding controller or feature, using a descriptive filename that reflects its purpose (e.g., products/available.blade.php).
 * Use Named Routes: Always use named routes instead of raw URLs to reference links or actions within views, which simplifies route management and modifications.
 * Translation: Use lang to show any text on screen.
+* Never use tags of php in any view
 
 ## Example: Revised Create Auction View
 Here’s the Create Auction View following these guidelines:
@@ -292,12 +294,19 @@ Here’s the Create Auction View following these guidelines:
 @endsection
 ```
 
-# Routes Rules
+# General Rules for Routes
 
-* All routes must be associated with a controller or a controller action, following the single controller principle for each resource.
-* Use named paths whenever possible to facilitate URL generation and maintain code consistency.
+* Named Routes: Always use named routes to simplify references in your views and controllers, making changes to URLs easier to manage.
+* Controller Mapping: Ensure that each route is clearly mapped to a corresponding controller method.
+* Simple and Clear URI: Use clear and descriptive URIs that intuitively suggest what the route does.
+* Consistent Naming: Maintain consistent naming for routes and methods to enhance readability and ease of navigation within the codebase.
+* Avoid Deep Nesting: Keep routes flat and avoid deeply nested routes to maintain simplicity and clarity.
+* Parameter Naming: Use meaningful names for route parameters to indicate what is expected (e.g., {id}, {userId}).
+* Direct Controller Binding: Directly bind controllers in the route definition when possible, ensuring straightforward linkage between routes and controller actions.
 
-# General Rules
-
-* Follow SOLID design principles and good programming practices.
-* Perform unit and integration testing to ensure functionality and code quality at all times.
+```
+Route::get('/products/avaliable', 'App\Http\Controllers\ProductController@avaliable')->name('product.avaliable');
+Route::get('/products/create', 'App\Http\Controllers\ProductController@create')->name('product.create');
+Route::post('/products/save', 'App\Http\Controllers\ProductController@save')->name('product.save');
+Route::get('/products/{id}', 'App\Http\Controllers\ProductController@show')->name('product.show');
+```
