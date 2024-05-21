@@ -302,7 +302,6 @@ Here’s the Create Auction View following these guidelines:
 * Consistent Naming: Maintain consistent naming for routes and methods to enhance readability and ease of navigation within the codebase.
 * Avoid Deep Nesting: Keep routes flat and avoid deeply nested routes to maintain simplicity and clarity.
 * Parameter Naming: Use meaningful names for route parameters to indicate what is expected (e.g., {id}, {userId}).
-* Direct Controller Binding: Directly bind controllers in the route definition when possible, ensuring straightforward linkage between routes and controller actions.
 
 ```
 Route::get('/products/avaliable', 'App\Http\Controllers\ProductController@avaliable')->name('product.avaliable');
