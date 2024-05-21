@@ -4,9 +4,9 @@ interesThing streamlines the process of buying, selling and auctioning pre-owned
 
 Developed by:
 
-* David Blandón Román (Architect)
-* Juan Martin Espitia (Developer)
-* Laura Ortiz Caballero (Developer)
+* David Blandón Román 
+* Juan Martin Espitia 
+* Laura Ortiz Caballero 
 
 [[Deliverable 1: MVC Architecture]]
 
