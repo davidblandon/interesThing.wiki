@@ -5,7 +5,7 @@
 * Validation: Handle request data validation at the beginning of controller methods or use Laravel's Form Request Validation for more complex scenarios.
 * Resourceful Routing: Use Laravel's resourceful routing conventions wherever applicable to ensure consistency in route naming and controller methods.
 * Clear Naming Conventions: Ensure method names clearly indicate their purpose, and keep route names consistent with these method names.
-* Error Handling: Gracefully manage errors within the application and return appropriate HTTP status codes along with informative error messages.
+* Error Handling: Gracefully manage errors within the application and return appropriate informative error messages.
 * Use Translations: Employ translation files (lang) for any text output, which will make localization efforts easier in the future.
 * Never echo directly in a controller.
 
