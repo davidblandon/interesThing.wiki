@@ -1,9 +1,24 @@
-# Codifyng Style Guide
+# Using Laravel Pint
 
-* Use camelCase for variable and method names in your Laravel controllers, models, and classes.
-* Name your controller, model, and resource classes using PascalCase format, and methods using camelCase.
-* Prefers descriptive and meaningful names for variables, methods, and classes.
-* Include clear, concise comments in your code to explain complex sections or design decisions.
-* Add a description of each attribute of each model.
+Laravel Pint is a code formatting tool designed to apply consistent PHP coding standards to Laravel projects. This guide will show you how to use Laravel Pint
 
-# Use of Laravel Pint
+## Configuration
+
+Active laravel pint with the following Artisan command:
+
+```bash
+php artisan pint:install
+```
+
+Running Laravel Pint
+To format your code using Laravel Pint, execute the following command in your project directory:
+
+Linux:
+```bash
+./vendor/bin/pint
+```
+
+Windows:
+```
+vendor/bin/pint
+```
