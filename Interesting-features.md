@@ -8,8 +8,8 @@ This feature allows the user to filter by the name of a specific auction in the 
 
 # 3. Download Order information as an Excel
 
-This feature allows the user to download the information of a given order in an excel. In the code is implemented in the file on the line to
+This feature allows the user to download the information of a given order in an excel. In the code is implemented in the files app\Util\OrderExcellDownload.php, app\Interfaces\OrderDownload.php, app\Providers\OrderServiceProvider.php
 
 # 4. Download Order information as a PDF
 
-This feature allows the user to download the information of a given order in a PDF. In the code is implemented in the file on the line to
+This feature allows the user to download the information of a given order in a PDF. In the code is implemented in the files app\Util\OrderPDFDownload.php, app\Interfaces\OrderDownload.php, app\Providers\OrderServiceProvider.php
