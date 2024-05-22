@@ -1,5 +1,5 @@
 # Logo
-
+![Interesthing logo](https://github.com/davidblandon/interesThing/assets/103081222/04bf69c4-54ed-4547-9889-4b83865123e6)
 
 # Verbal Model
 At our thrift store, we specialize in offering unique, high-quality items to our customers and we evaluate each one to ensure that items such as clothing, accessories and electronic equipment are in good condition.
@@ -15,4 +15,4 @@ When the auction ends, the customer with the highest bid becomes the winner and 
 
 # Architecture Diagram
 
-![](https://i.ibb.co/6sxYnxr/Whats-App-Image-2024-04-03-at-5-24-05-AM.jpg)
+![MVC_Interesthing drawio](https://github.com/davidblandon/interesThing/assets/103081222/7c409a3e-4384-40d0-8e65-ec490af90cc8)
